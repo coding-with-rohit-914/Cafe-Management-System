@@ -1,0 +1,225 @@
+#home{
+    height: 90vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(background\ image.jfif);
+    background-repeat: no-repeat;
+    background-position: 88%;
+    background-size:cover;
+    background-position:center;
+}
+
+#home .content{
+    padding-top: 180px;
+    margin-left: 50px;
+}
+#home .content h3{
+    font-size: 50px;
+    color: white;
+}
+#home .content p{
+    color: white;
+    margin-top: 10px;
+}
+
+#btn{
+    width: 150px;
+    height: 36px;
+    margin-top: 20px;
+    background: #f7f5f2;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    transition: 0.8s ease;
+    cursor: pointer;
+}
+
+#btn:hover{
+    background: #b2744c;
+}
+
+/* home section end*/
+
+
+
+
+
+
+
+
+
+/* menu start */
+
+#menu{
+    width: 100%;
+    margin-top: 60px;
+}
+.heading3{
+    text-align: center;
+    font-size: 30px;
+    color: #b2744c;
+    font-weight: bold;
+    border-bottom:2px solid #b2744c;
+}
+#container2{
+    margin-top: 50px;
+}
+#menu .card{
+    box-shadow: rgba(149, 157, 165,0.2) 0px 8px 24px;
+}
+.star i{
+    color:#b2744c;
+
+}
+#menu h3{
+    text-align: center;
+    color: #b2744c;
+    margin-top:10px;
+    font-size: 25px;
+}
+#menu p{
+    font-size: 16px;
+    color: #b2744c;
+    padding-top:10px ;
+}
+#menu p span{
+    float: right;
+    cursor: pointer;
+}
+
+/* menu end */
+
+
+
+
+
+
+
+
+/* contact start */
+
+#contact{
+    width: 100%;
+    height: 100vh;
+    padding-top: 70px;
+}
+#contact .container{
+    width: 100%;
+    height: 80vh;
+    background: linear-gradient(90deg, white 80%, #b2744c 20%);
+}
+.heading6{
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 70px;
+}
+.heading6 span{
+    color: #b2744c;
+}
+#content p{
+    font-weight: bold;
+    font-size: 13px;
+    color: black;
+}
+#contact input{
+    width: 380px;
+    border: none;
+    border-bottom: 1px solid #b2744c;
+}
+#contact-btn{
+    width: 200px;
+    height: 36px;
+    border: none;
+    background: #b2744c;
+    color: white;
+    font-weight: bold;
+    margin-top: 30px;
+    cursor: pointer;
+}
+#col{
+    width: 40%;
+    height: 56vh;
+    background: black;
+    margin-top: 78px;
+}
+#contact h1{
+    color: white;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+#contact #col p{
+    font-size: 15px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 13px;
+}
+@media screen and (max-width:766px){
+    #contact .container{
+        background: white;
+    }
+    #col{
+        width: 100%;
+        background: #b2744c;
+    }
+    #contact{
+        height: 150vh;
+    }
+}
+@media screen and (max-width:400px){
+    #contact input{
+        width: 250px;
+    }
+}
+
+
+
+/* contact end */
+
+
+/* blog start */
+
+#blogs{
+    width: 100%;
+    margin-top: 60px;
+}
+#blogs .heading7{
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-weight: bold;
+}
+#blogs .heading7 span{
+    color: #b2744c;
+}
+#blogs .container{
+    margin-top: 60px;
+}
+#blogs h5{
+   color: #b2744c;
+}
+#blogs-btn{
+    width: 200px;
+    height: 36px;
+    border: none;
+    color: #f6d4bd;
+    background: #b2744c;
+    cursor: pointer;
+}
+
+
+/* blog end */
+
+
+
+
+
+/* html{
+    scroll-behavior: smooth;
+}
+.arrow{
+    position: fixed;
+    height: 50px;
+    bottom: 40px;
+    right: 50px;
+    line-height: 50px;
+} */

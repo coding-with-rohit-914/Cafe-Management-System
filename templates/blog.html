@@ -1,0 +1,87 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    {% include 'cdnlines.html' %}
+    {% include 'navbar.html' %}
+    <title></title>
+    <style media="screen">
+
+#blogs{
+    width: 100%;
+    margin-top: 60px;
+}
+#blogs .heading7{
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-weight: bold;
+}
+#blogs .heading7 span{
+    color: #b2744c;
+}
+#blogs .container{
+    margin-top: 60px;
+}
+#blogs h5{
+   color: #b2744c;
+}
+#blogs-btn{
+    width: 200px;
+    height: 36px;
+    border: none;
+    color: #f6d4bd;
+    background: #b2744c;
+    cursor: pointer;
+}
+
+
+    </style>
+  </head>
+  <body>
+    <section id="blogs">
+<div class="heading7">latest <span>blogs</span></div>
+<div class="container">
+ <div class="row">
+   <div class="col-md-4 py-3 py-md-0" >
+     <div class="card">
+       <img src="/static/img/blog1.jpg" alt="">
+       <div class="card-body">
+         <h3>In our, latest blog</h3>
+         <h5>Admin / 9 mar 2022</h5>
+         <p> A cafe provide patrons with a place to congrigate, tolk, read, write, entertain one another, or pass the time, whether individually or in small groups. </p>
+         <button id="blogs-btn">read more.</button>
+       </div>
+     </div>
+   </div>
+   <div class="col-md-4 py-3 py-md-0" >
+     <div class="card">
+       <img src="/static/img/blog2.jpg" alt="">
+       <div class="card-body">
+         <h3>In our, latest blog</h3>
+         <h5>Admin / 11 Apr 2023</h5>
+         <p> Whether you prefer the bold richness of a dark roast coffee or delicate complexity of green tea, or extensive selection ensures theres somthing for everyone to enjoy. </p>
+         <button id="blogs-btn">read more.</button>
+       </div>
+     </div>
+   </div>
+   <div class="col-md-4 py-3 py-md-0" >
+     <div class="card">
+       <img src="/static/img/blog3.jpg" alt="">
+       <div class="card-body">
+         <h3>In our, latest blog</h3>
+         <h5>Admin / 6 may 2023</h5>
+         <p>serves various types of coffee, expresso, latte and cappuccino. and also we serve cold drinks, such as iced coffee and iced tea.</p>
+         <button id="blogs-btn">read more.</button>
+       </div>
+     </div>
+   </div>
+
+
+ </div>
+</div>
+</section>
+
+  </body>
+</html>

@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    {% include 'cdnlines.html' %}
+    {% include 'navbar.html' %}
+    <title>View Booking Page</title>
+    <style>
+    body{
+      background: url("/static/img/updatebackavif.avif");
+      background-size: cover;
+      opacity: 0.9;
+    }
+  </style>
+  </head>
+  <body>
+    <marquee><h1 class="text-center text-info">Update Booking Here!</h1></marquee>
+
+    <div class="container">
+      <!-- <div class="row"> -->
+      <form action="{% url 'updatebookingdata' row.id%}" method="post">
+        {% csrf_token %}
+        <div class="card">
+          <h4 class="text-center text-dark">Please Enter Your Data Here!</h4>
+          <div class="card-body">
+            <div class="row">
+          <div class="col-4 mt-2">
+            <label>Full Name:</label>
+            <input type="text" name="Full_Name" class="from-control" placeholder="First Name:" value="{{ row.fullname }}">
+
+            <label class="mt-3">Mobile No:</label>
+            <input type="number" name="Mobile_No" class="from-control" placeholder="Mobile Number:" value="{{ row.mobile }}">
+
+            <label class="mt-3">No of Persion:</label>
+            <input type="number" name="Persion" class="from-control" placeholder="No of Persion:" value="{{ row.persion }}">
+
+            <br>
+          </div>
+
+          <div class="col-4 mt-2">
+            <label>Book In Date:</label>
+            <input type="date" name="Book_In_Date" class="from-control" placeholder="Book In Date:" value="{{ row.bookdate }}">
+            <br>
+            <label class="mt-3">Book In Time:</label>
+            <input type="time" name="Book_In_Time" class="from-control" placeholder="Book In Time:" value="{{ row.booktime  }}">
+          </div>
+
+          <div class="container mt-3 text-center">
+            <input type="submit" class="btn btn-success btn-sm" value="Update">
+            <a href="{% url 'viewbooking' %}" class="btn btn-primary btn-sm ">Back</a>
+          </div>
+          </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    {% include 'cdnlines.html' %}
+    {% include 'navbar.html' %}
+    <title>View Booking Page</title>
+    <style media="screen">
+    body{
+      background: url(/static/img/ba);
+      background-size: cover;
+      opacity: 0.9;
+      overflow-x: hidden;
+    }
+    .a{
+      font-size: 50px;
+      text-shadow: 3px 3px black;
+      color: aqua;
+    }
+    </style>
+  </head>
+  <body>
+    <i><h1 class="text-center a">Welcome To cafe</h1></i>
+
+    <div class="container-fluid ">
+      <div class="card">
+        <div class="card-header">
+    <h1 class="text-center text-warning">All Booking Here!</h1>
+
+ <div class="text-left">
+       <a href="{% url 'booking' %}" class="btn btn-danger">Book table</a>
+       <a href="{% url 'adminhome' %}" class="btn btn-info">Home</a>
+ </div>
+       {% if data %}
+       <table class="table mt-1 table-bordered text-center">
+         <thead>
+           <tr>
+             <th>Full Name</th>
+             <th>Mobile No</th>
+             <th>Persion</th>
+             <th>Book In Date</th>
+             <th>Book In Time</th>
+             <th>Action</th>
+           </tr>
+         </thead>
+         <tbody>
+           {% for i in data %}
+           <tr class="text-center">
+             <td>{{ i.fullname }}</td>
+             <td>{{ i.mobile }}</td>
+             <td>{{ i.persion }}</td>
+             <td>{{ i.bookdate }}</td>
+             <td>{{ i.booktime }}</td>
+             <td>
+             <a href="{% url 'updatebooking' i.id %}" class=""><i class="fa-solid fa-pen-to-square"></i>U</a>
+             <a href="{% url 'paymentpage' %}" class=""><i class="fa-brands fa-cc-amazon-pay"></i>P</a>
+             <a href="{% url 'deletebooking' i.id %}" class=""><i class="fa-solid fa-delete-left"></i>D</a>
+             </td>
+           </tr>
+           {% endfor %}
+         </tbody>
+       </table>
+       {% else %}
+       <h2 class="text-center">No Booking Data Available!</h2>
+       {% endif %}
+       </div>
+     </div>
+   </div>
+  </body>
+</html>

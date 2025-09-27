@@ -1,0 +1,155 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% include 'cdnlines.html' %}
+    {% include 'navbar.html' %}
+    <title>Document</title>
+    <link rel="stylesheet" href="coffe.css">
+
+
+    <!-- /* bootstarp link */ -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- /* bootstarp link */ -->
+
+    <!-- fonts links -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <!-- fonts links -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- this is icons link -->
+
+ <style media="screen">
+ /* contact start */
+
+#contact{
+  width: 100%;
+  height: 100vh;
+  padding-top: 70px;
+}
+#contact .container{
+  width: 100%;
+  height: 80vh;
+  background: linear-gradient(90deg, white 80%, #b2744c 20%);
+}
+.heading6{
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 70px;
+}
+.heading6 span{
+  color: #b2744c;
+}
+#content p{
+  font-weight: bold;
+  font-size: 13px;
+  color: black;
+}
+#contact input{
+  width: 380px;
+  border: none;
+  border-bottom: 1px solid #b2744c;
+}
+#contact-btn{
+  width: 200px;
+  height: 36px;
+  border: none;
+  background: #b2744c;
+  color: white;
+  font-weight: bold;
+  margin-top: 30px;
+  cursor: pointer;
+}
+#col{
+  width: 40%;
+  height: 56vh;
+  background: black;
+  margin-top: 78px;
+}
+#contact h1{
+  color: white;
+  font-size: 25px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+#contact #col p{
+  font-size: 15px;
+  color: white;
+  margin-top: 30px;
+  margin-left: 13px;
+}
+@media screen and (max-width:766px){
+  #contact .container{
+      background: white;
+  }
+  #col{
+      width: 100%;
+      background: #b2744c;
+  }
+  #contact{
+      height: 150vh;
+  }
+}
+@media screen and (max-width:400px){
+  #contact input{
+      width: 250px;
+  }
+}
+
+
+
+/* contact end */
+
+ </style>
+
+</head>
+<body>
+
+
+  <!-- contact start -->
+
+<section id="contact">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-7">
+          <div class="heading6"><span>Feedback</span></div>
+      <form method="post">
+        {% csrf_token %}
+          <input type="text" name="Name" class="form-control" placeholder="name"><br>
+          <input type="email" name="Email" class="form-control" placeholder="email"><br>
+          <input type="text" name="Feedback" class="form-control" placeholder="Feedback"><br>
+          <button type="submit" id="contact-btn">Submit</button>
+
+     </form>
+
+          {% if fbs %}
+            {% for i in fbs %}
+               <b class="text-success">Feedbacks:</b> <br>  <p class="text-danger">{{ i.name }} {{ i.email }}  {{ i.feedback }}</p> <br>
+            {% endfor %}
+              {% else %}
+                <h3 class="text-success">No Feedbacks Avaliable</h3>
+          {% endif %}
+        </div>
+
+        <div class="col-md-5" id="col">
+          <h1>Contact Us</h1>
+          <p><i class="fa-regular fa-envelope"></i>example@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i>+910000000000</p>
+          <p><i class="fa-solid fa-building-columns"></i>..Lorem ipsum dolor sit.</p>
+
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- contact end -->
+</body>
+</html>
